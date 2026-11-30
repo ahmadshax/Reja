@@ -15,12 +15,18 @@ app.set("views", "views");
 app.set("view engine", "ejs");
 
 // 4 ruting code
-app.get("/", function (req , res) {
-    res.end("Hello World by me")
+// app.get("/", function (req , res) {
+//     res.end("Hello World by me")
+// } );
+
+app.post("/create-item", function (req , res) {
+    // res.end("Hello ")
+    console.log(req.body)
+    res.json({test:"tekshirildi"})
 } );
 
-app.get("/hello", function (req , res) {
-    res.end("Hello ")
+app.get("/", function (req , res) {
+    res.render("harid.ejs")
 } );
 
 const server = http.createServer(app);
