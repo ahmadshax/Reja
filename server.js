@@ -3,8 +3,8 @@ const express = require("express");
 const app = express();
 const http = require("http");
 const fs = require("fs")
-
  
+  
  
 let user;
 fs.readFile("database/user.json", "utf8", (err, data) => {
@@ -31,12 +31,12 @@ app.set("view engine", "ejs");
 
 app.post("/create-item", function (req , res) {
     // res.end("Hello ")
-    console.log(req.body)    
+    console.log(req.body)     
     res.json({test:"tekshirildi"} )     
-} );           
+} );            
        
 app.get("/", function (req , res) {     
-    res.render("harid.ejs")        
+    res.render("harid.ejs")         
 } );               
          
 app.get("/author", function (req , res) { 
