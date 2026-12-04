@@ -1,3 +1,24 @@
+// Task A:
+// let countStrat = 0;
+
+
+// function countLetter (letter, word ) {
+// for  (let i = 0 ; i < word.length; i++) {
+//     if (word[i] === letter) {
+//         harf++;
+//     }
+// }
+// return countStrat;
+// }
+
+// console.log(countLetter("o", "elephant"));
+
+
+
+/*   #################################.  */
+
+
+
 // console.log("Dream map");
 
 // const dreamMap = [
@@ -21,8 +42,15 @@
 //         else if (a > 50 && a <=70  ) callback (null, dreamMap[5]);
 
 //         else {
+                
+            // setInterval(function () {
+            //     callback (null, dreamMap[5]);      //   SETINTERVAL bilan ishlash
+            // },2000)
+
+
+
 //             setTimeout(function() {
-//                 callback (null, dreamMap[6]);    // callback settimeoutdi kutib otirmedi va keingi console.log ga otib ketadi    
+//                 callback (null, dreamMap[6]);    // callback SETTIMOUT kutib otirmedi va keingi console.log ga otib ketadi    
 //             }, 3000);
 //         }
       
@@ -44,24 +72,7 @@
 
 /*   #################################.  */
 
-// Task A:
-// let countStrat = 0;
 
-
-// function countLetter (letter, word ) {
-// for  (let i = 0 ; i < word.length; i++) {
-//     if (word[i] === letter) {
-//         harf++;
-//     }
-// }
-// return countStrat;
-// }
-
-// console.log(countLetter("o", "elephant"));
-
-
-
-/*   #################################.  */
 
 
 
@@ -87,7 +98,10 @@
 //         else if (a > 50 && a <=60) return market[3];
 //         else if (a > 60 && a <=70 ) return market[4];
 //         else {
-//             return market[5]
+//             return new Promise ((resolve, rejected) => 
+//             setTimeout(() => {
+//                 resolve (market[5])
+//             }, 3000))
 //         }
 
 // };
@@ -109,3 +123,25 @@
 // });
 
 // console.log("passed here 2")
+
+
+
+
+
+// /* ASYNC / AWAIT  */
+// async function run() {
+//     let javob = await option(20);
+//     console.log(javob);
+//     javob = await option(41);
+//     console.log(javob);
+//     javob = await option(87);
+//     console.log(javob);
+// }
+
+// run();
+
+
+
+
+
+/*   #################################.  */
