@@ -11,19 +11,20 @@
 // masalani yechimi:
 
 // Task A:
-// let countStrat = 0;
+let countStrat = 0;
 
+ 
+function countLetter (harf, word ) {
+for  (let i = 0 ; i < word.length; i++) {
+    if (word[i] === harf ) {
+        countStrat++;
+    }
+}
+  return countStrat;
+}
 
-// function countLetter (letter, word ) {
-// for  (let i = 0 ; i < word.length; i++) {
-//     if (word[i] === letter) {
-//         harf++;
-//     }
-// }
-// return countStrat;
-// }
-
-// console.log(countLetter("o", "elephant"));
+console.log( countLetter("e", "elephant1"));
+console.log( countLetter("2", "elephant122233"));
 
 
 
