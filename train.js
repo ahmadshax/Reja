@@ -1,3 +1,24 @@
+// TASK B: 
+
+// Shunday function tuzing, u 1ta string parametrga ega bolsin, hamda osha stringda qatnashgan raqamlarni sonini bizga return qilsin.
+// MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
+
+
+
+let hisob = 0;
+
+ function countNumber(parametr) {
+    for (let i = 0; i< parametr.length; i++) {
+        if (parametr[i] >="0" && parametr[i] <="9"){
+            hisob++
+     } 
+     }
+       return hisob;
+};
+console.log(countNumber("hhp123456"));
+
+
+
 // MITASK’larni train.js fileda yozasiz!
 
 // yozish tartibingiz:
