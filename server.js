@@ -1,51 +1,36 @@
-console.log("Start project");
-const express = require("express");
-const app = express();
 const http = require("http");
-const fs = require("fs")
- 
-  
- 
-let user;
-fs.readFile("database/user.json", "utf8", (err, data) => {
-if(err) {
-console. log( "ERROR:", err) ; }
-else { user = JSON.parse (data) }
-}); 
-// 1 kirish code
-app.use(express.static("public"));
-app.use(express.json());
-app.use(express.urlencoded ( {extended: true}));
+// const app = require("./app");
+const mongodb = require("mongodb");
 
 
-// 2 sessions
+let db;
+const connactionString = "mongodb+srv://admin:lb14KbD2wR5mX9ME@reja.hltu85z.mongodb.net/";
 
-// 3 views code
-app.set("views", "views");
-app.set("view engine", "ejs");
 
-// 4 ruting code
-// app.get("/", function (req , res) {
-//     res.end("Hello World by me")
-// } ); 
+mongodb.connect(
+    connactionString,
+    {
+      useNewUrlParser: true, 
+      useUnifiedTopology: true
+    },
+    (err, client ) => {
+if (err) console. log("ERROR on connection MongoDB");
+else{
+    console.log("Good connected")
 
-app.post("/create-item", function (req , res) {
-    // res.end("Hello ")
-    console.log(req.body)     
-    // res.json({test:"tekshirildi"} )     
-    res.redirect("/")
-} );            
-       
-app.get("/", function (req , res) {     
-    res.render("reja")         
-} );               
-         
-app.get("/author", function (req , res) { 
-    res.render("author", {user: user})
-} );    
-  
-const server = http.createServer(app);
+    module.exports = client;
+
+    const app = require("./app");
+    const server = http.createServer(app);
 let PORT = 3000; 
 server.listen(PORT, function(){
-    console.log(`SERVER IS ${PORT}`);
-});                                                                                    
+    console.log(`SERVER IS ${PORT}, http://localhost:${PORT}`);
+}); 
+}
+ }
+)
+// const server = http.createServer(app);
+// let PORT = 3000; 
+// server.listen(PORT, function(){
+//     console.log(`SERVER IS ${PORT}, http://localhost:${PORT}`);
+// });  
