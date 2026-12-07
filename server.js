@@ -13,7 +13,7 @@ console. log( "ERROR:", err) ; }
 else { user = JSON.parse (data) }
 }); 
 // 1 kirish code
-app.use(express. static("public"));
+app.use(express.static("public"));
 app.use(express.json());
 app.use(express.urlencoded ( {extended: true}));
 
@@ -32,11 +32,12 @@ app.set("view engine", "ejs");
 app.post("/create-item", function (req , res) {
     // res.end("Hello ")
     console.log(req.body)     
-    res.json({test:"tekshirildi"} )     
+    // res.json({test:"tekshirildi"} )     
+    res.redirect("/")
 } );            
        
 app.get("/", function (req , res) {     
-    res.render("harid.ejs")         
+    res.render("reja")         
 } );               
          
 app.get("/author", function (req , res) { 

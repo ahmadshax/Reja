@@ -11,20 +11,20 @@
 // masalani yechimi:
 
 // Task A:
-let countStrat = 0;
+// let countStrat = 0;
 
  
-function countLetter (harf, word ) {
-for  (let i = 0 ; i < word.length; i++) {
-    if (word[i] === harf ) {
-        countStrat++;
-    }
-}
-  return countStrat;
-}
+// function countLetter (harf, word ) {
+// for  (let i = 0 ; i < word.length; i++) {
+//     if (word[i] === harf ) {
+//         countStrat++;
+//     }
+// }
+//   return countStrat;
+// }
 
-console.log( countLetter("e", "elephant1"));
-console.log( countLetter("2", "elephant122233"));
+// console.log( countLetter("e", "elephant1"));
+// console.log( countLetter("2", "elephant122233"));
 
 
 
@@ -56,9 +56,9 @@ console.log( countLetter("2", "elephant122233"));
 
 //         else {
                 
-            // setInterval(function () {
-            //     callback (null, dreamMap[5]);      //   SETINTERVAL bilan ishlash
-            // },2000)
+//             setInterval(function () {
+//                 callback (null, dreamMap[5]);      //   SETINTERVAL bilan ishlash
+//             },2000)
 
 
 
@@ -124,7 +124,7 @@ console.log( countLetter("2", "elephant122233"));
 
 
   
-/* .then() - RESOLVE  qiladi.   .catch() - REJECTE qiladi */
+// /* .then() - RESOLVE  qiladi.   .catch() - REJECTE qiladi */
 
 // option(21)
 // .then((data) => {
