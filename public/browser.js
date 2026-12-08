@@ -18,10 +18,10 @@ return `
             </button>
         </div>
 
-    </li>;`
+    </li>`
 } 
 
-let createField = document.getElementById("create-field");
+let createField = document.getElementById("create-field")
 
 document
 .getElementById("create-form") 
@@ -33,12 +33,12 @@ axios
 
 .post("/create-item", { reja: createField.value })
 .then((response) => {
-document.getElementById("item-list") .insertAdjacentHTML ("beforeend", itemTemplate(response.data));
+document.getElementById("item-list") .insertAdjacentHTML ("beforeend", itemTemplate(response.data))
 
 createField.value = "";
 createField.focus();
 })
-. catch((err) => {});
+.catch((err) => {})
 
 
 })
