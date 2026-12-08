@@ -12,6 +12,7 @@
   "author": "andrew",
   "license": "ISC",
   "dependencies": {
+    "bootstrap": "^4.6.2",
     "ejs": "^7.0.2",
     "express": "^5.3.0",
     "mongodb": "^3.2.6",
