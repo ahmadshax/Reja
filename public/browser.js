@@ -1,3 +1,7 @@
+
+
+
+
 console.log("BackEnd is running")
 
 function itemTemplate(item){
@@ -38,7 +42,45 @@ document.getElementById("item-list") .insertAdjacentHTML ("beforeend", itemTempl
 createField.value = "";
 createField.focus();
 })
-.catch((err) => {})
-
-
+.catch((err) => {
+    console.log("try again")
 })
+
+
+});
+
+document.addEventListener("click", function(e) {
+   
+    console.log("cliik ishladi")
+    if (e.target.classList.contains("delete-me")) {
+       if (confirm("aniq ochirmoqchimisz")){
+      
+        axios.post("/delete-item", { 
+            id: e.target.getAttribute("data-id")
+        })
+        .then((respose) => {
+            console.log("delete yopildi");
+            e.target.classList.parentElement.parentElement.remove()
+        
+        })
+    
+        .catch((err) => {
+            console.log(err)
+        });
+    }
+
+}
+});
+        
+     
+
+
+
+
+
+
+
+
+
+  
+  
