@@ -37,12 +37,18 @@ app.post("/create-item", (req, res) => {
 console.log(req.body);
 
 const new_reja = req.body.reja;
+
+// Mongodb collection ichiga malumot qowadi //
 db. collection("plans") .insertOne({ reja: new_reja }, (err, data) => {
 
     console.log(data.ops);
     res.json (data.ops[0])
 });
 });
+
+
+// delete button //
+
 
 app.post("/delete-item", (req, res) => {
  const id = req.body.id;

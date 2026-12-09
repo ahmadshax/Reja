@@ -49,6 +49,9 @@ createField.focus();
 
 });
 
+
+// Delete done //
+
 document.addEventListener("click", function(e) {
    
     console.log("cliik ishladi")

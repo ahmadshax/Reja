@@ -1,3 +1,96 @@
+class Shop {
+constructor(non, lagmon, cola) {
+this.non = non;
+this.lagmon = lagmon;
+this.cola = cola;
+}
+
+qoldiq() {
+    const time = new Date().toLocaleTimeString("uz-UZ", {
+        hour: "2-digit",
+        minute: "2-digit"
+    });
+
+    return `Hozir ${time} da ${this.non}ta non, ${this.lagmon}ta lagmon va ${this.cola}ta cola mavjud!`;
+}
+
+sotish(product, quantity) {
+    const time = new Date().toLocaleTimeString("uz-UZ");
+
+    if (this[product] === undefined) {
+    return `${product} dokonda mavjud emas`
+    }
+
+    if (this[product] < quantity) {
+        console.log(`mahsulot soni yetarli emas`)
+        return
+    }
+
+
+    this[product] -= quantity;
+
+    console.log(`${time} da ${quantity}ta ${product} sotildi!`);
+}
+
+qabul(product, quantity) {
+    const time = new Date().toLocaleTimeString("uz-UZ");
+
+    if (this[product] === undefined) {
+        returnHozir `${time} da ${this.non}ta non` 
+    }
+
+    this[product] += quantity;
+
+    console.log(`${time} da ${quantity}ta ${product} qabul qilindi!`);
+}
+}
+
+
+const shop = new Shop(4, 5, 2);
+
+console.log(shop.qoldiq());
+
+shop.sotish("non", 7);
+
+shop.qabul("cola", 4);
+
+console.log(shop.qoldiq());
+
+
+// sotildi(){
+
+// console.log(`non ${this.sotish} sotildi` )
+// }
+
+// qabulqilindi(){
+// console.log(`cola ${this.qabul} qabul qilindi`)
+// }
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // TASK B: 
 
 // Shunday function tuzing, u 1ta string parametrga ega bolsin, hamda osha stringda qatnashgan raqamlarni sonini bizga return qilsin.
@@ -5,17 +98,17 @@
 
 
 
-let hisob = 0;
+// let hisob = 0;
 
- function countNumber(parametr) {
-    for (let i = 0; i< parametr.length; i++) {
-        if (parametr[i] >="0" && parametr[i] <="9"){
-            hisob++
-     } 
-     }
-       return hisob;
-};
-console.log(countNumber("hhp123456"));
+//  function countNumber(parametr) {
+//     for (let i = 0; i< parametr.length; i++) {
+//         if (parametr[i] >="0" && parametr[i] <="9"){
+//             hisob++
+//      } 
+//      }
+//        return hisob;
+// };
+// console.log(countNumber("hhp123456"));
 
 
 
