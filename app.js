@@ -68,7 +68,7 @@ app.get ("/", function (req, res) {
 db. collection("plans") .find ()
 .toArray((err, data) => { 
 if (err) {
-res. end ("something went wrong");
+res.end ("something went wrong");
 } else {
 console. log (data); res.render ("reja", { items: data});
 }

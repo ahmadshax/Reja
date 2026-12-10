@@ -63,7 +63,7 @@ document.addEventListener("click", function(e) {
         })
         .then((respose) => {
             console.log("delete yopildi");
-            e.target.classList.parentElement.parentElement.remove()
+            e.target.parentElement.parentElement.remove()
         
         })
     

@@ -13,7 +13,7 @@ this.cola = cola;
 }
 
 qoldiq() {
-    const time = new Date().toLocaleTimeString("uz-UZ", {
+    const time = new Date().toLocaleTimeString("ko-KR", {
         hour: "2-digit",
         minute: "2-digit"
     });
