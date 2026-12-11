@@ -1,3 +1,22 @@
+// TASK-D: 
+
+// Shunday function tuzing, u 2ta string parametr ega bolsin, hamda agar har ikkala string bir hil harflardan iborat bolsa true aks holda false qaytarsin
+
+// MASALAN checkContent("mitgroup", "gmtiprou") return qiladi true;//
+
+
+function checkLetters(word1, word2) {
+    if (word1.length !== word2.length) {
+        return false
+    }
+    let array1 = word1.split("").sort().join("")
+    let array2 = word2.split("").sort().join("")
+    return array1===array2;
+}
+
+console.log(checkLetters("helloguys", "guyshello"));
+
+
 /*.  MITASK-C 
 
 Shunday class tuzing tuzing nomi Shop, va uni constructoriga 3 hil mahsulot pass bolsin, hamda classning 3ta methodi bolsin, biri qoldiq, biri sotish va biri qabul. Har bir method ishga tushgan vaqt ham log qilinsin.
@@ -5,63 +24,63 @@ MASALAN: const shop = new Shop(4, 5, 2); shop.qoldiq() return hozir 20:40da 4ta 
 
 */
 
-class Shop {
-constructor(non, lagmon, cola) {
-this.non = non;
-this.lagmon = lagmon;
-this.cola = cola;
-}
+// class Shop {
+// constructor(non, lagmon, cola) {
+// this.non = non;
+// this.lagmon = lagmon;
+// this.cola = cola;
+// }
 
-qoldiq() {
-    const time = new Date().toLocaleTimeString("ko-KR", {
-        hour: "2-digit",
-        minute: "2-digit"
-    });
+// qoldiq() {
+//     const time = new Date().toLocaleTimeString("ko-KR", {
+//         hour: "2-digit",
+//         minute: "2-digit"
+//     });
 
-    return `Hozir ${time} da ${this.non}ta non, ${this.lagmon}ta lagmon va ${this.cola}ta cola mavjud!`;
-}
+//     return `Hozir ${time} da ${this.non}ta non, ${this.lagmon}ta lagmon va ${this.cola}ta cola mavjud!`;
+// }
 
-sotish(product, quantity) {
-    const time = new Date().toLocaleTimeString("uz-UZ");
+// sotish(product, quantity) {
+//     const time = new Date().toLocaleTimeString("uz-UZ");
 
-    if (this[product] === undefined) {
-    return `${product} dokonda mavjud emas`
-    }
+//     if (this[product] === undefined) {
+//     return `${product} dokonda mavjud emas`
+//     }
 
-    if (this[product] < quantity) {
-        console.log(`mahsulot soni yetarli emas`)
-        return
-    }
-
-
-    this[product] -= quantity;
-
-    console.log(`${time} da ${quantity}ta ${product} sotildi!`);
-}
-
-qabul(product, quantity) {
-    const time = new Date().toLocaleTimeString("uz-UZ");
-
-    if (this[product] === undefined) {
-        returnHozir `${time} da ${this.non}ta non` 
-    }
-
-    this[product] += quantity;
-
-    console.log(`${time} da ${quantity}ta ${product} qabul qilindi!`);
-}
-}
+//     if (this[product] < quantity) {
+//         console.log(`mahsulot soni yetarli emas`)
+//         return
+//     }
 
 
-const shop = new Shop(4, 5, 2);
+//     this[product] -= quantity;
 
-console.log(shop.qoldiq());
+//     console.log(`${time} da ${quantity}ta ${product} sotildi!`);
+// }
 
-shop.sotish("non", 7);
+// qabul(product, quantity) {
+//     const time = new Date().toLocaleTimeString("uz-UZ");
 
-shop.qabul("cola", 4);
+//     if (this[product] === undefined) {
+//         returnHozir `${time} da ${this.non}ta non` 
+//     }
 
-console.log(shop.qoldiq());
+//     this[product] += quantity;
+
+//     console.log(`${time} da ${quantity}ta ${product} qabul qilindi!`);
+// }
+// }
+
+
+// const shop = new Shop(4, 5, 2);
+
+// console.log(shop.qoldiq());
+
+// shop.sotish("non", 7);
+
+// shop.qabul("cola", 4);
+
+// console.log(shop.qoldiq());
 
 
 // sotildi(){
