@@ -66,9 +66,18 @@ db.collection("plans").findOneAndUpdate({_id: new mongodb.ObjectId(data.id)},
  function(err,data){
     res.json({state: "successed"})
  })
+});
+
+
+// delete all button //
+
+app.post ("/delete-all", (req,res) =>{
+if(req.body.delete_all) {
+db.collection("plans").deleteMany(function () {
+res.json({state: "hamma rejalar ochirildi" })
 })
-
-
+}
+});
          
 
 
