@@ -73,6 +73,30 @@ document.addEventListener("click", function(e) {
     }
 
 }
+
+// edit operation //
+
+ console.log("cliik ishladi")
+    if (e.target.classList.contains("edit-me")) {
+      let userInput = prompt(
+        "Ozgarishni kiriting ",
+        e.target.parentElement.parentElement.querySelector(".item-text").innerHTML
+      );
+      if (userInput) {
+             axios.post("/edit-item", { 
+            id: e.target.getAttribute("data-id"),
+            new_input:userInput,
+        })
+
+        .then((respose) => {
+           e.target.parentElement.parentElement.querySelector(".item-text").innerHTML = userInput;
+        
+        })
+        .catch((err) => {
+            console.log("Qaytadan harakat qilin")
+        });
+      }
+    }
 });
         
      
