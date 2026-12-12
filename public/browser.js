@@ -11,14 +11,14 @@ return `
         <span class="item-text"> ${item.reja}</span>
 
         <div>
-            <button data_id ="${item._id}"
+            <button data-id ="${item._id}"
             class="edit-me btn btn-secondary btn-sm mr-1">
-                O'zgartirish
+                Ozgartirish
             </button>
 
-            <button data_id ="${item._id}"
+            <button data-id ="${item._id}"
             class="delete-me btn btn-danger btn-sm">
-                O'chirish
+                Ochirish
             </button>
         </div>
 
@@ -78,17 +78,20 @@ document.addEventListener("click", function(e) {
 
  console.log("cliik ishladi")
     if (e.target.classList.contains("edit-me")) {
-      let userInput = prompt(
+ 
+      let userInput = prompt(                                           
         "Ozgarishni kiriting ",
         e.target.parentElement.parentElement.querySelector(".item-text").innerHTML
       );
       if (userInput) {
-             axios.post("/edit-item", { 
+
+             axios
+             .post("/edit-item", { 
             id: e.target.getAttribute("data-id"),
             new_input:userInput,
         })
 
-        .then((respose) => {
+        .then((response) => {
            e.target.parentElement.parentElement.querySelector(".item-text").innerHTML = userInput;
         
         })

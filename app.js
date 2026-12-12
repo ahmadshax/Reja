@@ -39,7 +39,7 @@ console.log(req.body);
 const new_reja = req.body.reja;
 
 // Mongodb collection ichiga malumot qowadi //
-db. collection("plans") .insertOne({ reja: new_reja }, (err, data) => {
+db.collection("plans") .insertOne({ reja: new_reja }, (err, data) => {
 
     console.log(data.ops);
     res.json (data.ops[0])
@@ -59,11 +59,16 @@ app.post("/delete-item", (req, res) => {
 
 // edit button //
 
+
 app.post("/edit-item", (req, res) => {
+  
  const data = req.body;
-db.collection("plans").findOneAndUpdate({_id: new mongodb.ObjectId(data.id)}, 
-{$set: {reja: data.new_input}},
+
+   console.log("keldi:", data)
+db.collection("plans").findOneAndUpdate({ _id: new mongodb.ObjectId(data.id)}, 
+{ $set: {reja: data.new_input}},
  function(err,data){
+      console.log("natija:",err)
     res.json({state: "successed"})
  })
 });
@@ -83,7 +88,7 @@ res.json({state: "hamma rejalar ochirildi" })
 
 app.get ("/", function (req, res) {
     console.log("user entered /")
-db. collection("plans") .find ()
+db.collection("plans") .find ()
 .toArray((err, data) => { 
 if (err) {
 res.end ("something went wrong");
